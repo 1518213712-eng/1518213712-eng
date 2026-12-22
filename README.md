@@ -20,8 +20,34 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/h02.svg">
-  <img src="assets/light/h02.svg" alt="02 在造：一张给 agent 的桌子，一张给朋友的牌桌。" width="100%">
+  <img src="assets/light/h02.svg" alt="02 在造：一片给 agent 的海，一张给 agent 的桌子，一张给朋友的牌桌。" width="100%">
 </picture>
+
+<a href="https://github.com/1518213712-eng/shoal">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/shoal.svg">
+  <img src="assets/light/shoal.svg" alt="群游 Shoal：只跟一个总控说话，几家 AI 分头游开，做完再游回来。独立开发，已开源。" width="100%">
+</picture>
+</a>
+
+<a href="https://1518213712-eng.github.io/shoal/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shoal/team-zh-black.webp">
+  <img src="assets/shoal/team-zh-white.webp" alt="群游 Shoal：总控分派任务，右侧的字符鲨鱼显示各家 AI 的工作状态" width="100%">
+</picture>
+</a>
+
+<a href="https://1518213712-eng.github.io/shoal/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/shoal-foot-site.svg">
+  <img src="assets/light/shoal-foot-site.svg" alt="群游 Shoal 官网，macOS 应用，支持手机扫码遥控" width="50%">
+</picture>
+</a><a href="https://github.com/1518213712-eng/shoal">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/shoal-foot-source.svg">
+  <img src="assets/light/shoal-foot-source.svg" alt="群游 Shoal 源码，TypeScript、Electron、Swift" width="50%">
+</picture>
+</a>
 
 <a href="https://github.com/1518213712-eng/crewmind">
 <picture>
